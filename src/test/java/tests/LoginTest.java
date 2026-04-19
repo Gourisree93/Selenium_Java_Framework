@@ -15,5 +15,7 @@ public class LoginTest extends BaseTest{
 		loginPage.enterPassword("secret_sauce");
 		loginPage.clickLoginButton();
 		Assert.assertEquals(driver.getTitle(), "Swag Labs");
+		
+		//added comment
 	}
 }
